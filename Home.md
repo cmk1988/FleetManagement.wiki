@@ -22,4 +22,5 @@ Standarddaten wiederherstellen Mit dem Befehl „Standarddaten wiederherstellen�
 Verkettung von Befehlen: Es ist möglich mehrere Befehle hintereinander auszuführen. Jeder Befehl muss dafür vom vorherigen mit einem Semikolon getrennt werden. Einige Befehle müssen sogar verkettet werden. Ein Beispiel dafür ist das Auswählen und Ausgeben. Dafür werden die Befehle select und output hintereinander ausgeführt. Die Befehlszeile sieht dann zum Beispiel so aus: „select 1;output“. Als erstes werden alle Fahrzeuge deren Kennzeichen „1“ beinhaltet ausgewählt und anschliessend ausgegeben. 
 Die Befehlszeile „select 1;select 2;output“ wählt alle Fahrzeuge deren Kennzeichen „1“ beinhaltet aus, anschliessend werden der Auswahl alle Fahrzeuge deren Kennzeichen „2“ beinhaltet der Auswahl hinzugefügt und die kombinierte Auswahl wird ausgegeben.
 Die Befehle „löschen“ und „parken“ löschen auch die derzeitige Auswahl. Wenn Sie zum Beispiel Fahrzeugen einen neuen Parkplatz zuweisen und die Fahrzeuge anschliessend ausgeben wollen selektieren Sie die Fahrzeuge nach dem umparken erneut.
-Beispiel einer Verkettung
+
+Vielen Dank für Ihre Aufmerksamkeit!
